@@ -1,0 +1,35 @@
+﻿node.exe : 
+<anonymous_script>:1
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (<anonym  
+  ous_script>:1:String) []   
+ , RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+```json
+^
+
+SyntaxError: Unexpected 
+token '`', "```json
+{
+"... is not valid JSON
+    at JSON.parse 
+(<anonymous>)
+    at testRiyaOnboarding (D:
+\SYRUSTEST\traceback-ai\apps\
+backend\src\test-flow.ts:25:2
+4)
+    at process.processTicksAn
+dRejections (node:internal/pr
+ocess/task_queues:103:5)
+
+Node.js v24.13.1
